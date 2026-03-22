@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+    <item
+        android:id="@+id/textoFragment"
+        android:icon="@drawable/ic_launcher_foreground"
+        android:title="Inicio" />
+
+    <item
+        android:id="@+id/imagenFragment"
+        android:icon="@drawable/ic_launcher_foreground"
+        android:title="Galería" />
+
+    <item
+        android:id="@+id/listaFragment"
+        android:icon="@drawable/ic_launcher_foreground"
+        android:title="Lista" />
+</menu>
